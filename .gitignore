@@ -1,0 +1,26 @@
+# Personal Google location history — never commit this!
+Records.json
+*.json
+
+# Image working directories
+images/
+tagged/
+taggedAlready/
+noExif/
+noLocation/
+renamed/
+duplicates/
+invalid/
+*.jpg
+*.jpeg
+*.png
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Editors
+.idea/
+.vscode/
